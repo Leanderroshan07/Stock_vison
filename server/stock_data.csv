@@ -1,0 +1,21 @@
+symbol,stock_name,price,change_percent,volume,sector,timestamp
+AAPL,Apple Inc.,175.50,1.25,5000000,Technology,2023-10-26T10:00:00Z
+GOOGL,Alphabet Inc.,135.20,-0.45,2500000,Technology,2023-10-26T10:00:00Z
+MSFT,Microsoft Corp.,330.00,0.80,3000000,Technology,2023-10-26T10:00:00Z
+AMZN,Amazon.com Inc.,130.00,0.50,4000000,Consumer Cyclical,2023-10-26T10:00:00Z
+TSLA,Tesla Inc.,220.00,-1.50,6000000,Consumer Cyclical,2023-10-26T10:00:00Z
+NVDA,NVIDIA Corp.,450.00,2.10,7000000,Technology,2023-10-26T10:00:00Z
+META,Meta Platforms,300.00,1.10,3500000,Technology,2023-10-26T10:00:00Z
+NFLX,Netflix Inc.,400.00,-0.80,1500000,Communication Services,2023-10-26T10:00:00Z
+AMD,Advanced Micro Devices,105.00,1.50,4500000,Technology,2023-10-26T10:00:00Z
+INTC,Intel Corp.,35.00,-0.20,2000000,Technology,2023-10-26T10:00:00Z
+JPM,JPMorgan Chase,145.00,0.30,1800000,Financial Services,2023-10-26T10:00:00Z
+V,Visa Inc.,240.00,0.40,1200000,Financial Services,2023-10-26T10:00:00Z
+PG,Procter & Gamble,150.00,0.10,1000000,Consumer Defensive,2023-10-26T10:00:00Z
+KO,Coca-Cola Co.,58.00,0.05,1100000,Consumer Defensive,2023-10-26T10:00:00Z
+XOM,Exxon Mobil,110.00,-0.60,2200000,Energy,2023-10-26T10:00:00Z
+CVX,Chevron Corp.,160.00,-0.50,1900000,Energy,2023-10-26T10:00:00Z
+PFE,Pfizer Inc.,32.00,0.20,1300000,Healthcare,2023-10-26T10:00:00Z
+JNJ,Johnson & Johnson,155.00,0.15,1400000,Healthcare,2023-10-26T10:00:00Z
+BA,Boeing Co.,190.00,-1.20,1600000,Industrials,2023-10-26T10:00:00Z
+CAT,Caterpillar Inc.,250.00,0.90,1700000,Industrials,2023-10-26T10:00:00Z
