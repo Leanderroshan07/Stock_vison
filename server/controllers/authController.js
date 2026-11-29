@@ -1,6 +1,7 @@
 const User = require('../models/User');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
+const JWT_SECRET = process.env.JWT_SECRET || 'stockvision_dev_secret';
 
 // Register User
 exports.register = async (req, res) => {
@@ -31,7 +32,7 @@ exports.register = async (req, res) => {
 
         jwt.sign(
             payload,
-            process.env.JWT_SECRET,
+            JWT_SECRET,
             { expiresIn: '5d' },
             (err, token) => {
                 if (err) throw err;
@@ -67,7 +68,7 @@ exports.login = async (req, res) => {
 
         jwt.sign(
             payload,
-            process.env.JWT_SECRET,
+            JWT_SECRET,
             { expiresIn: '5d' },
             (err, token) => {
                 if (err) throw err;

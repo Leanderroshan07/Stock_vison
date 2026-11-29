@@ -26,14 +26,20 @@ const Register = () => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        setError('');
         if (password !== confirmPassword) {
             setError("Passwords do not match");
             return;
         }
 
         try {
-            await register(name, email, password);
-            navigate('/');
+            const result = await register(name, email, password);
+            if (result?.success) {
+                navigate('/');
+                return;
+            }
+
+            setError(result?.msg || 'Registration failed');
         } catch (err) {
             setError(err.msg || "Registration failed");
         }
